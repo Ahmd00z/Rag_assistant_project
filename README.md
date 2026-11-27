@@ -307,17 +307,20 @@ Evaluated on 10 diverse historical benchmark queries (`data/processed/rag_evalua
 
 The sidebar lists the book's chapters with their starting pages; each answer shows the chapter and page it was drawn from, plus an expandable list of the 3 retrieved passages.
 
-![Main interface with a grounded Arabic answer and source citation](docs/screenshots/in_domain_query.png)
+<img width="1917" height="872" alt="Screenshot 2026-11-27 022901" src="https://github.com/user-attachments/assets/de714dca-a672-4f0a-ae44-58c31065cc38" />
+
 
 ### Out-of-domain refusal (hallucination prevention)
 
 A question unrelated to the book gets an explicit "no answer found in the book" response instead of an invented one.
 
-![Out-of-domain question refused by the assistant](docs/screenshots/out_of_domain.png)
+<img width="1917" height="447" alt="Screenshot 2026-11-27 022937" src="https://github.com/user-attachments/assets/b0e82b40-028b-46e0-a545-90e12016ca18" />
+
 
 ### Another in-domain query
 
-![Second in-domain question with a multi-page source citation](docs/screenshots/in_domain_query_2.png)
+<img width="1917" height="865" alt="Screenshot 2026-11-27 023009" src="https://github.com/user-attachments/assets/5793d9e6-9dc4-4c0b-9a2e-119702133648" />
+
 
 ---
 
