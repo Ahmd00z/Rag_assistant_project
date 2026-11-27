@@ -1,0 +1,79 @@
+{
+  "exported_at": "2026-11-26T23:54:59.812604",
+  "vector_store": {
+    "provider": "chromadb",
+    "persist_directory": "data/chroma_db",
+    "collection_name": "french_campaign_rag",
+    "total_chunks": 2007,
+    "distance_metric": "cosine"
+  },
+  "chunking": {
+    "strategy": "chapter_aware_recursive",
+    "chunk_size": 800,
+    "chunk_overlap": 150
+  },
+  "models": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "embedding_prefix_query": "query: ",
+    "embedding_prefix_passage": "passage: ",
+    "llm_model": "qwen2.5:3b",
+    "llm_provider": "ollama"
+  },
+  "retrieval": {
+    "strategy": "pure_semantic_cross_chapter",
+    "top_k": 3,
+    "candidate_pool_size": 15,
+    "chapter_boost_delta": 0.03,
+    "chapter_hints": {
+      "غزو مصر": [
+        "وصول",
+        "وصلت",
+        "غزو",
+        "احتلال",
+        "نابليون",
+        "بونابرت",
+        "محمد كريم",
+        "شبراخيت",
+        "امبابه",
+        "ابي قير"
+      ],
+      "سيرة منو": [
+        "سيره",
+        "نشاه",
+        "تدرج",
+        "مناصبه",
+        "حياته",
+        "بداياته"
+      ],
+      "التجربة الاستعمارية": [
+        "اصلاحات",
+        "الديوان",
+        "الضرائب",
+        "المجمع العلمي",
+        "كليبر",
+        "مستعمره"
+      ],
+      "خروج الفرنسيين": [
+        "خروج",
+        "جلاء",
+        "مفاوضات",
+        "العريش",
+        "استسلام",
+        "رحيل",
+        "فريان",
+        "لانوس"
+      ],
+      "أثر التجربة الاستعمارية": [
+        "بعد رحيل",
+        "نتائج الحمله",
+        "التجربه الاستعماريه"
+      ]
+    }
+  },
+  "generation": {
+    "temperature": 0.1,
+    "repeat_penalty": 1.15,
+    "num_ctx": 4096,
+    "citation_mode": "single_primary_chapter_footer"
+  }
+}

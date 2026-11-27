@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables & logs
+.env
+backend/.env
+frontend/.env
+*.log
+
+# Duplicate vector stores & raw PDF (keep only backend/data/vector_store & processed parquet)
+data/chroma_db/
+notebooks/chroma_db/
+data/*.pdf
+
+# OS & IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

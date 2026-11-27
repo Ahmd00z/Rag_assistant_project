@@ -1,0 +1,11 @@
+# TEMPLATE - replace with the output of `pip freeze` from your backend venv.
+# Pin chromadb to the SAME version used in the notebook (check: pip show chromadb).
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+ollama
+chromadb
+sentence-transformers
+pytest
+httpx
